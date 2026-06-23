@@ -40,5 +40,5 @@ Python · Bots (Telegram/WhatsApp) · Autenticación · CORS · Validaciones
 ## 📫 Contacto
 
 [LinkedIn](https://www.linkedin.com/in/pablo-dario-piris-248032347)
-[email]
-(pablodariopiris@gmail.com)
+
+pablodariopiris@gmail.com
